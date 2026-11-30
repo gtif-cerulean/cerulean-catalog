@@ -183,7 +183,7 @@
       "interval": [
         [
           "2025-10-31T23:45:00Z",
-          "2026-11-29T03:08:00Z"
+          "2026-11-30T04:20:00Z"
         ]
       ]
     }
@@ -191,8 +191,8 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Energy",
       "Shipping",
+      "Energy",
       "Aquaculture"
     ],
     "sensor": [
