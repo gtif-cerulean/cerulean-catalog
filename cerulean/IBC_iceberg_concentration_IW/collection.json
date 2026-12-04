@@ -183,7 +183,7 @@
       "interval": [
         [
           "2023-11-25T10:01:00Z",
-          "2026-12-02T09:32:59Z"
+          "2026-12-04T10:05:00Z"
         ]
       ]
     }
@@ -191,9 +191,9 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Energy",
+      "Aquaculture",
       "Shipping",
-      "Aquaculture"
+      "Energy"
     ],
     "sensor": [
       "Satellite S1 IW"
