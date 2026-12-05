@@ -358,7 +358,7 @@
       "interval": [
         [
           "2022-01-01T00:00:00Z",
-          "2026-12-13T00:00:00Z"
+          "2026-12-14T00:00:00Z"
         ]
       ]
     }
@@ -366,13 +366,13 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Aquaculture",
       "Shipping",
-      "Energy"
+      "Energy",
+      "Aquaculture"
     ],
     "sensor": [
-      "Satellite S1 IW",
       "Satellite RCM",
+      "Satellite S1 IW",
       "Numerical model"
     ]
   },
