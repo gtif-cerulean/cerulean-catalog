@@ -44,7 +44,7 @@
       "interval": [
         [
           "2025-01-01T00:00:00Z",
-          "2026-12-06T00:00:00Z"
+          "2026-12-07T00:00:00Z"
         ]
       ]
     }
@@ -55,7 +55,7 @@
       "href": "https://workspace-ui-public.cif.gtif.eox.at/api/public/share/public-4wazei3y-02/dmi-ice-charts/flatgeobuf/daily_items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 73873,
+      "file:size": 73958,
       "roles": [
         "collection-mirror"
       ]
