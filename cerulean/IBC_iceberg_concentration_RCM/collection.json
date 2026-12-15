@@ -183,7 +183,7 @@
       "interval": [
         [
           "2025-10-31T23:45:00Z",
-          "2026-12-10T02:06:00Z"
+          "2026-12-15T01:41:00Z"
         ]
       ]
     }
@@ -192,8 +192,8 @@
   "summaries": {
     "themes": [
       "Shipping",
-      "Aquaculture",
-      "Energy"
+      "Energy",
+      "Aquaculture"
     ],
     "sensor": [
       "Satellite RCM"
