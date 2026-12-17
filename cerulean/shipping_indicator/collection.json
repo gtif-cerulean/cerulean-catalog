@@ -367,12 +367,12 @@
   "summaries": {
     "themes": [
       "Energy",
-      "Aquaculture",
-      "Shipping"
+      "Shipping",
+      "Aquaculture"
     ],
     "sensor": [
-      "Satellite RCM",
       "Numerical model",
+      "Satellite RCM",
       "Satellite S1 IW"
     ]
   },
