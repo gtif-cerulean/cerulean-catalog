@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.0,
               "format": "range",
               "minimum": 0.0,
-              "step": 0.01
+              "default": 0.0,
+              "step": 0.002
             },
             "vmax": {
               "type": "number",
-              "default": 0.3,
               "format": "range",
-              "maximum": 0.45,
-              "step": 0.01
+              "maximum": 0.376,
+              "default": 0.3,
+              "step": 0.002
             }
-          },
-          "format": "minmax"
+          }
         },
         "vectorStyle": {
           "type": "string",
@@ -110,20 +110,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "vectorStyle"
       ]
     },
     "legend": {
       "title": "Sea ice speed [m/s]",
       "scaleType": "continuous",
-      "tickFormat": ".2f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00016",
@@ -158,7 +157,7 @@
       "interval": [
         [
           "2022-06-01T00:00:00Z",
-          "2026-12-25T00:00:00Z"
+          "2026-12-26T00:00:00Z"
         ]
       ]
     }
@@ -169,7 +168,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 47906,
+      "file:size": 47920,
       "roles": [
         "collection-mirror"
       ]

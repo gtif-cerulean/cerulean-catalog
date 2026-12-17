@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.005,
               "format": "range",
-              "minimum": 0.005,
-              "step": 0.1
+              "minimum": -0.7,
+              "default": 0.005,
+              "step": 0.02
             },
             "vmax": {
               "type": "number",
-              "default": 2.782,
               "format": "range",
-              "maximum": 4.173,
-              "step": 0.1
+              "maximum": 3.48,
+              "default": 2.782,
+              "step": 0.02
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -210,20 +210,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Mole concentration of zooplankton expressed as carbon in sea water [mmol/m^3]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00015",
@@ -256,7 +255,7 @@
       "interval": [
         [
           "2023-11-29T00:00:00Z",
-          "2026-12-25T00:00:00Z"
+          "2026-12-26T00:00:00Z"
         ]
       ]
     }
@@ -267,7 +266,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 37620,
+      "file:size": 37634,
       "roles": [
         "collection-mirror"
       ]

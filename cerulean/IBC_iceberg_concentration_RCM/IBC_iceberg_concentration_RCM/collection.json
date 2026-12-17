@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.0,
               "format": "range",
               "minimum": 0.0,
-              "step": 0.1
+              "default": 0.0,
+              "step": 0.01
             },
             "vmax": {
               "type": "number",
-              "default": 1.0,
               "format": "range",
-              "maximum": 1.5,
-              "step": 0.1
+              "maximum": 1.25,
+              "default": 1.0,
+              "step": 0.01
             }
-          },
-          "format": "minmax"
+          }
         },
         "style": {
           "type": "string",
@@ -99,19 +99,18 @@
         }
       },
       "required": [
-        "vminmax",
-        "cmap"
+        "cmap",
+        "vminmax"
       ]
     },
     "legend": {
       "title": "Number of icebergs per unit area (RCM) [#/100 km^2]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00129",
@@ -146,7 +145,7 @@
       "interval": [
         [
           "2025-10-31T23:45:00Z",
-          "2026-12-16T02:20:00Z"
+          "2026-12-17T01:21:00Z"
         ]
       ]
     }
@@ -157,7 +156,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 26529,
+      "file:size": 26554,
       "roles": [
         "collection-mirror"
       ]

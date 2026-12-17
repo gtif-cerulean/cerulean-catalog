@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": -3.0,
               "format": "range",
-              "minimum": -3.0,
-              "step": 1
+              "minimum": -11.4,
+              "default": -3.0,
+              "step": 0.2
             },
             "vmax": {
               "type": "number",
-              "default": 30.0,
               "format": "range",
-              "maximum": 45.0,
-              "step": 1
+              "maximum": 38.4,
+              "default": 30.0,
+              "step": 0.2
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -210,20 +210,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Sea water potential temperature [°C]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00016",

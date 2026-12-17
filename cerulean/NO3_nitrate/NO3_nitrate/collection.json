@@ -65,27 +65,6 @@
           ],
           "default": "matter"
         },
-        "vminmax": {
-          "type": "object",
-          "title": "Value Range",
-          "properties": {
-            "vmin": {
-              "type": "number",
-              "default": 0.0,
-              "format": "range",
-              "minimum": 0.0,
-              "step": 1
-            },
-            "vmax": {
-              "type": "number",
-              "default": 41.463,
-              "format": "range",
-              "maximum": 62.195,
-              "step": 1
-            }
-          },
-          "format": "minmax"
-        },
         "logScale": {
           "type": "string",
           "title": "Log Scale",
@@ -213,10 +192,9 @@
         },
         "style": {
           "type": "string",
-          "template": "cmap:{{cmap}},range:{{vminmax.vmin}}/{{vminmax.vmax}}{{logScale}}",
+          "template": "cmap:{{cmap}}{{logScale}}",
           "watch": {
             "cmap": "cmap",
-            "vminmax": "vminmax",
             "logScale": "logScale"
           },
           "options": {
@@ -225,7 +203,6 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
         "logScale",
         "elevation"
@@ -234,12 +211,7 @@
     "legend": {
       "title": "Mole concentration of nitrate in sea water [mmol/m^3]",
       "scaleType": "log10",
-      "tickFormat": ".0f",
-      "rangeProperty": "cmap",
-      "domainProperties": [
-        "vmin",
-        "vmax"
-      ]
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00015",
@@ -273,7 +245,7 @@
       "interval": [
         [
           "2021-11-01T00:00:00Z",
-          "2026-12-25T00:00:00Z"
+          "2026-12-26T00:00:00Z"
         ]
       ]
     }
@@ -284,7 +256,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 51849,
+      "file:size": 51863,
       "roles": [
         "collection-mirror"
       ]

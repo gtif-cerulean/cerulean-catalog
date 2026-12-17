@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.005,
               "format": "range",
-              "minimum": 0.005,
-              "step": 0.01
+              "minimum": -0.135,
+              "default": 0.005,
+              "step": 0.005
             },
             "vmax": {
               "type": "number",
-              "default": 0.557,
               "format": "range",
-              "maximum": 0.836,
-              "step": 0.01
+              "maximum": 0.695,
+              "default": 0.557,
+              "step": 0.005
             }
-          },
-          "format": "minmax"
+          }
         },
         "style": {
           "type": "string",
@@ -99,19 +99,18 @@
         }
       },
       "required": [
-        "vminmax",
-        "cmap"
+        "cmap",
+        "vminmax"
       ]
     },
     "legend": {
       "title": "Mass concentration of microphytoplankton expressed as chlorophyll in sea water [mg/m^3]",
       "scaleType": "continuous",
-      "tickFormat": ".2f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00279",

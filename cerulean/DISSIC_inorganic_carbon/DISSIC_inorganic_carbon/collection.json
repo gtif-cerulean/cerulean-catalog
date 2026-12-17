@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 1.985,
               "format": "range",
-              "minimum": 1.985,
-              "step": 0.01
+              "minimum": 1.875,
+              "default": 1.985,
+              "step": 0.005
             },
             "vmax": {
               "type": "number",
-              "default": 2.411,
               "format": "range",
-              "maximum": 3.617,
-              "step": 0.01
+              "maximum": 2.52,
+              "default": 2.411,
+              "step": 0.005
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -210,20 +210,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Mole concentration of dissolved inorganic carbon in sea water [mol/m^3]",
       "scaleType": "continuous",
-      "tickFormat": ".2f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00015",
@@ -257,7 +256,7 @@
       "interval": [
         [
           "2021-11-01T00:00:00Z",
-          "2026-12-25T00:00:00Z"
+          "2026-12-26T00:00:00Z"
         ]
       ]
     }
@@ -268,7 +267,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 51958,
+      "file:size": 51972,
       "roles": [
         "collection-mirror"
       ]

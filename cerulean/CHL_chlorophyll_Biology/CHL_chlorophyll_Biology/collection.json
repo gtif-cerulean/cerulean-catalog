@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.027,
               "format": "range",
-              "minimum": 0.027,
-              "step": 0.1
+              "minimum": -0.42,
+              "default": 0.027,
+              "step": 0.02
             },
             "vmax": {
               "type": "number",
-              "default": 1.813,
               "format": "range",
-              "maximum": 2.72,
-              "step": 0.1
+              "maximum": 2.26,
+              "default": 1.813,
+              "step": 0.02
             }
-          },
-          "format": "minmax"
+          }
         },
         "style": {
           "type": "string",
@@ -99,19 +99,18 @@
         }
       },
       "required": [
-        "vminmax",
-        "cmap"
+        "cmap",
+        "vminmax"
       ]
     },
     "legend": {
       "title": "Mass concentration of chlorophyll a in sea water - Biology [mg/m^3]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00279",

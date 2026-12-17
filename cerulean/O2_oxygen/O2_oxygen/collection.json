@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 40.238,
               "format": "range",
-              "minimum": 40.238,
-              "step": 1
+              "minimum": -46.0,
+              "default": 40.238,
+              "step": 2.0
             },
             "vmax": {
               "type": "number",
-              "default": 378.48,
               "format": "range",
-              "maximum": 567.72,
-              "step": 1
+              "maximum": 464.0,
+              "default": 378.48,
+              "step": 2.0
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -210,20 +210,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Mole concentration of dissolved molecular oxygen in sea water [mmol/m^3]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00015",
@@ -257,7 +256,7 @@
       "interval": [
         [
           "2021-11-01T00:00:00Z",
-          "2026-12-25T00:00:00Z"
+          "2026-12-26T00:00:00Z"
         ]
       ]
     }
@@ -268,7 +267,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 51943,
+      "file:size": 51957,
       "roles": [
         "collection-mirror"
       ]
