@@ -185,7 +185,7 @@
       "interval": [
         [
           "2026-01-03T00:00:00Z",
-          "2026-12-20T00:00:00Z"
+          "2026-12-21T00:00:00Z"
         ]
       ]
     }
@@ -209,8 +209,8 @@
   ],
   "summaries": {
     "themes": [
-      "Shipping",
       "Energy",
+      "Shipping",
       "Aquaculture"
     ]
   },
