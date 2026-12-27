@@ -173,8 +173,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-26T15:11:52.830316Z",
-          "2026-12-26T15:11:52.830316Z"
+          "2026-12-27T15:36:41.869175Z",
+          "2026-12-27T15:36:41.869175Z"
         ]
       ]
     }
@@ -183,8 +183,8 @@
   "summaries": {
     "themes": [
       "Energy",
-      "Aquaculture",
-      "Shipping"
+      "Shipping",
+      "Aquaculture"
     ]
   },
   "assets": {
