@@ -180,8 +180,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-29T16:45:42.304776Z",
-          "2026-12-29T16:45:42.304776Z"
+          "2026-12-30T16:29:14.200923Z",
+          "2026-12-30T16:29:14.200923Z"
         ]
       ]
     }
@@ -189,8 +189,8 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Shipping",
-      "Energy"
+      "Energy",
+      "Shipping"
     ],
     "satellite": [
       "multiple"
